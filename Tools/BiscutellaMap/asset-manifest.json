@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/Tools/BiscutellaMap/static/css/main.a3a83106.css",
+    "main.js": "/Tools/BiscutellaMap/static/js/main.920d8734.js",
+    "index.html": "/Tools/BiscutellaMap/index.html",
+    "main.a3a83106.css.map": "/Tools/BiscutellaMap/static/css/main.a3a83106.css.map",
+    "main.920d8734.js.map": "/Tools/BiscutellaMap/static/js/main.920d8734.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.a3a83106.css",
+    "static/js/main.920d8734.js"
+  ]
+}
