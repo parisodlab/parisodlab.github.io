@@ -1,13 +1,13 @@
 {
   "files": {
-    "main.css": "/Tools/BiscutellaMap/static/css/main.b9e080aa.css",
-    "main.js": "/Tools/BiscutellaMap/static/js/main.7b4c78ea.js",
+    "main.css": "/Tools/BiscutellaMap/static/css/main.90931a1f.css",
+    "main.js": "/Tools/BiscutellaMap/static/js/main.a826d054.js",
     "index.html": "/Tools/BiscutellaMap/index.html",
-    "main.b9e080aa.css.map": "/Tools/BiscutellaMap/static/css/main.b9e080aa.css.map",
-    "main.7b4c78ea.js.map": "/Tools/BiscutellaMap/static/js/main.7b4c78ea.js.map"
+    "main.90931a1f.css.map": "/Tools/BiscutellaMap/static/css/main.90931a1f.css.map",
+    "main.a826d054.js.map": "/Tools/BiscutellaMap/static/js/main.a826d054.js.map"
   },
   "entrypoints": [
-    "static/css/main.b9e080aa.css",
-    "static/js/main.7b4c78ea.js"
+    "static/css/main.90931a1f.css",
+    "static/js/main.a826d054.js"
   ]
 }
